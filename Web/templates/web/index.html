@@ -1,0 +1,55 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bincom Polling Portal</title>
+    <meta name="desciption" content="This project convey information about vote result in delta state, Nigeria and also additional way for user to add a new polling unit to the already exisinng polling unit in delta state, nigeria">
+    <meta name='robots' content="noindex, nofollow">
+    <link rel="stylesheet" href="{% static "css/index.css" %}">
+    <link rel="icon" href="{% static "img/bincom.jfif" %}">
+</head>
+<body>
+    <header class="main-header">
+        <a href="/" class="img-hero">
+            <img src="{% static "img/bincom.jfif" %}" alt="Bicom Logo" width="50" height="50">
+        </a>
+        <div>
+            <h2>Bincom Election Portal</h2>
+            <span>Delta state, Nigeria</span>
+        </div>
+        <p>2026</p>
+    </header>
+
+    <nav>
+        <ul class="main-navigation">
+            <li larger-width>Polling Unit Result</li>
+            <li>LGA Result</li>
+            <li>+ Polling Unit</li>
+        </ul>
+    </nav>
+
+    <fieldset class="filter-section">
+
+        <legend>Filter </legend>
+
+        <select name="polling-unit" id="polling-unit">
+            {% for i in [1,2,3,4] %}
+            <option value="">{{i}}</option>
+            {% endfor %}
+        </select>
+        <label for="search-db">Search</label>
+        <input type="search" placeholder="Search by name..." id="search-db">
+    </fieldset>
+
+    {% comment %} <section class="pu-result">
+        Polling unit result
+    </section>
+
+    <section class="lga-result">
+        LGA result
+    </section> {% endcomment %}
+</body>
+</html>
