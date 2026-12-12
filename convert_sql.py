@@ -1,4 +1,4 @@
-# Covert SQL dump file to actual database - SQLITE for noe
+# Covert SQL dump file to actual database - SQLITE for now
 import re
 import sqlite3
 from pathlib import Path

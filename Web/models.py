@@ -85,7 +85,7 @@ class Lga(models.Model):
     state_id = models.IntegerField()
     lga_description = models.TextField(blank=True, null=True)
     entered_by_user = models.CharField(max_length=50)
-    date_entered = models.DateTimeField()
+    date_entered = models.CharField(max_length=50)
     user_ip_address = models.CharField(max_length=50)
 
     class Meta:
@@ -94,6 +94,7 @@ class Lga(models.Model):
 
 
 class Party(models.Model):
+    id = models.IntegerField(primary_key=True)
     partyid = models.CharField(max_length=11)
     partyname = models.CharField(max_length=11)
 
@@ -138,7 +139,7 @@ class Ward(models.Model):
     lga_id = models.IntegerField()
     ward_description = models.TextField(blank=True, null=True)
     entered_by_user = models.CharField(max_length=50)
-    date_entered = models.DateTimeField()
+    date_entered = models.CharField(max_length=50)
     user_ip_address = models.CharField(max_length=50)
 
     class Meta:
